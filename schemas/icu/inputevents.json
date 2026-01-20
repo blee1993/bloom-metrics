@@ -1,0 +1,32 @@
+{
+  "table": "inputevents",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "stay_id", "type": "long" },
+    { "name": "caregiver_id", "type": "long" },
+    { "name": "starttime", "type": "timestamp" },
+    { "name": "endtime", "type": "timestamp" },
+    { "name": "storetime", "type": "timestamp" },
+    { "name": "itemid", "type": "long" },
+    { "name": "amount", "type": "double" },
+    { "name": "amountuom", "type": "string" },
+    { "name": "rate", "type": "double" },
+    { "name": "rateuom", "type": "string" },
+    { "name": "orderid", "type": "long" },
+    { "name": "linkorderid", "type": "long" },
+    { "name": "ordercategoryname", "type": "string" },
+    { "name": "secondaryordercategoryname", "type": "string" },
+    { "name": "ordercomponenttypedescription", "type": "string" },
+    { "name": "ordercategorydescription", "type": "string" },
+    { "name": "patientweight", "type": "double" },
+    { "name": "totalamount", "type": "double" },
+    { "name": "totalamountuom", "type": "string" },
+    { "name": "isopenbag", "type": "int" },
+    { "name": "continueinnextdept", "type": "int" },
+    { "name": "statusdescription", "type": "string" },
+    { "name": "originalamount", "type": "double" },
+    { "name": "originalrate", "type": "double" }
+  ],
+  "partitions": ["ordercategoryname"]
+}

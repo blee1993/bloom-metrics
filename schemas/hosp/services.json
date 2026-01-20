@@ -1,0 +1,11 @@
+{
+  "table": "services",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "transfertime", "type": "timestamp" },
+    { "name": "prev_service", "type": "string" },
+    { "name": "curr_service", "type": "string" }
+  ],
+  "partitions": ["curr_service"]
+}

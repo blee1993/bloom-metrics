@@ -1,0 +1,7 @@
+{
+  "table": "provider",
+  "columns": [
+    { "name": "provider_id", "type": "string" }
+  ],
+  "partitions": []
+}

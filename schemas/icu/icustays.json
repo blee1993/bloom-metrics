@@ -1,0 +1,14 @@
+{
+  "table": "icustays",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "stay_id", "type": "long" },
+    { "name": "first_careunit", "type": "string" },
+    { "name": "last_careunit", "type": "string" },
+    { "name": "intime", "type": "timestamp" },
+    { "name": "outtime", "type": "timestamp" },
+    { "name": "los", "type": "double" }
+  ],
+  "partitions": ["last_careunit"]
+}

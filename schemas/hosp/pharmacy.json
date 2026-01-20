@@ -1,0 +1,33 @@
+{
+  "table": "pharmacy",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "pharmacy_id", "type": "long" },
+    { "name": "poe_id", "type": "string" },
+    { "name": "starttime", "type": "timestamp" },
+    { "name": "stoptime", "type": "timestamp" },
+    { "name": "medication", "type": "string" },
+    { "name": "proc_type", "type": "string" },
+    { "name": "status", "type": "string" },
+    { "name": "entertime", "type": "timestamp" },
+    { "name": "verifiedtime", "type": "timestamp" },
+    { "name": "route", "type": "string" },
+    { "name": "frequency", "type": "string" },
+    { "name": "disp_sched", "type": "string" },
+    { "name": "infusion_type", "type": "string" },
+    { "name": "sliding_scale", "type": "string" },
+    { "name": "lockout_interval", "type": "string" },
+    { "name": "basal_rate", "type": "double" },
+    { "name": "one_hr_max", "type": "double" },
+    { "name": "doses_per_24_hrs", "type": "double" },
+    { "name": "duration", "type": "double" },
+    { "name": "duration_interval", "type": "string" },
+    { "name": "expiration_value", "type": "double" },
+    { "name": "expiration_unit", "type": "string" },
+    { "name": "expirationdate", "type": "timestamp" },
+    { "name": "dispensation", "type": "string" },
+    { "name": "fill_quantity", "type": "double" }
+  ],
+  "partitions": ["medication"]
+}

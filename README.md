@@ -52,9 +52,9 @@ Sourced from hospital EHR records
 | prescriptions.csv.gz         | 578.2 MB   | hosp |
 | pharmacy.csv.gz              | 501.4 MB   | hosp |
 | microbiologyevents.csv.gz    | 112.2 MB   | hosp |
+| poe_detail.csv.gz            | 52.7 MB    | hosp |
 | transfers.csv.gz             | 44.0 MB    | hosp |
 | omr.csv.gz                   | 42.0 MB    | hosp |
-| poe_detail.csv.gz            | 52.7 MB    | hosp |
 | services.csv.gz              | 8.2 MB     | hosp |
 | procedures_icd.csv.gz        | 7.4 MB     | hosp |
 | drgcodes.csv.gz              | 9.3 MB     | hosp |
@@ -86,6 +86,11 @@ Sourced from hospital EHR records
 ## Generate parquet files with AWS Glue 
 
 MIMIC-IV schemas are located in `schemas/` which correspond to tables in the `hosp` and `icu` modules. <br/>
+
+Copy the schemas and glue script to your aws bucket. 
+For example: 
+
+'make copy SCHEMAS=s3://<your-bucket-name>/schemas/ GLUE=s3://<your-bucket-name>/glue/'
 
 Invoke the AWS Glue scripts to create parquet files of cleaned data. <br/>
 

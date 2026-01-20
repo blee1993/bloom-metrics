@@ -1,0 +1,10 @@
+{
+  "table": "d_hcpcs",
+  "columns": [
+    { "name": "code", "type": "string" },
+    { "name": "category", "type": "string" },
+    { "name": "long_description", "type": "string" },
+    { "name": "short_description", "type": "string" }
+  ],
+  "partitions": ["short_description"]
+}

@@ -1,0 +1,15 @@
+{
+  "table": "outputevents",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "stay_id", "type": "long" },
+    { "name": "caregiver_id", "type": "long" },
+    { "name": "charttime", "type": "timestamp" },
+    { "name": "storetime", "type": "timestamp" },
+    { "name": "itemid", "type": "long" },
+    { "name": "value", "type": "double" },
+    { "name": "valueuom", "type": "string" }
+  ],
+  "partitions": ["subject_id"]
+}

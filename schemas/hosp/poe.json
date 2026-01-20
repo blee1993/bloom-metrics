@@ -1,0 +1,18 @@
+{
+  "table": "poe",
+  "columns": [
+    { "name": "poe_id", "type": "string" },
+    { "name": "poe_seq", "type": "int" },
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "ordertime", "type": "timestamp" },
+    { "name": "order_type", "type": "string" },
+    { "name": "order_subtype", "type": "string" },
+    { "name": "transaction_type", "type": "string" },
+    { "name": "discontinue_of_poe_id", "type": "string" },
+    { "name": "discontinued_by_poe_id", "type": "string" },
+    { "name": "order_provider_id", "type": "string" },
+    { "name": "order_status", "type": "string" }
+  ],
+  "partitions": ["order_type"]
+}

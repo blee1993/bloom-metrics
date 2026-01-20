@@ -1,0 +1,11 @@
+{
+  "table": "omr",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "chartdate", "type": "timestamp" },
+    { "name": "seq_num", "type": "int" },
+    { "name": "result_name", "type": "string" },
+    { "name": "result_value", "type": "string" }
+  ],
+  "partitions": ["result_name"]
+}

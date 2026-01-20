@@ -1,0 +1,22 @@
+{
+  "table": "labevents",
+  "columns": [
+    {"name": "labevent_id", "type": "long"},
+    {"name": "subject_id", "type": "long"},
+    {"name": "hadm_id", "type": "long"},
+    {"name": "specimen_id", "type": "long"},
+    {"name": "itemid", "type": "long"},
+    {"name": "order_provider_id", "type": "long"},
+    {"name": "charttime", "type": "timestamp"},
+    {"name": "storetime", "type": "timestamp"},
+    {"name": "value", "type": "string"},
+    {"name": "valuenum", "type": "double"},
+    {"name": "valueuom", "type": "string"},
+    {"name": "ref_range_lower", "type": "double"},
+    {"name": "ref_range_upper", "type": "double"},
+    {"name": "flag", "type": "string"},
+    {"name": "priority", "type": "string"},
+    {"name": "comments", "type": "string"}
+  ],
+  "partitions": ["order_provider_id"]
+}

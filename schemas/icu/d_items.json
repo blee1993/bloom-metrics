@@ -1,0 +1,15 @@
+{
+  "table": "d_items",
+  "columns": [
+    { "name": "itemid", "type": "long" },
+    { "name": "label", "type": "string" },
+    { "name": "abbreviation", "type": "string" },
+    { "name": "linksto", "type": "string" },
+    { "name": "category", "type": "string" },
+    { "name": "unitname", "type": "string" },
+    { "name": "param_type", "type": "string" },
+    { "name": "lownormalvalue", "type": "string" },
+    { "name": "highnormalvalue", "type": "string" }
+  ],
+  "partitions": ["category"]
+}

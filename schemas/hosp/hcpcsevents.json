@@ -1,0 +1,12 @@
+{
+  "table": "hcpcsevents",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "chartdate", "type": "timestamp" },
+    { "name": "hcpcs_cd", "type": "string" },
+    { "name": "seq_num", "type": "int" },
+    { "name": "short_description", "type": "string" }
+  ],
+  "partitions": ["hcpcs_cd"]
+}

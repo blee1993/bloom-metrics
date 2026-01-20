@@ -1,0 +1,13 @@
+{
+  "table": "drgcodes",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "drg_type", "type": "string" },
+    { "name": "drg_code", "type": "string" },
+    { "name": "description", "type": "string" },
+    { "name": "drg_severity", "type": "int" },
+    { "name": "drg_mortality", "type": "int" }
+  ],
+  "partitions": ["drg_severity"]
+}

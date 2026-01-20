@@ -1,0 +1,10 @@
+{
+  "table": "d_labitems",
+  "columns": [
+    { "name": "itemid", "type": "long" },
+    { "name": "label", "type": "string" },
+    { "name": "fluid", "type": "string" },
+    { "name": "category", "type": "string" }
+  ],
+  "partitions": ["category"]
+}

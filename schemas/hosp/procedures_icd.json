@@ -1,0 +1,12 @@
+{
+  "table": "procedures_icd",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "seq_num", "type": "int" },
+    { "name": "chartdate", "type": "timestamp" },
+    { "name": "icd_code", "type": "string" },
+    { "name": "icd_version", "type": "int" }
+  ],
+  "partitions": ["seq_num"]
+}

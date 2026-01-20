@@ -1,0 +1,9 @@
+{
+  "table": "d_icd_diagnoses",
+  "columns": [
+    { "name": "icd_code", "type": "string" },
+    { "name": "icd_version", "type": "int" },
+    { "name": "long_title", "type": "string" }
+  ],
+  "partitions": ["icd_version"]
+}

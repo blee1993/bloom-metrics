@@ -1,0 +1,13 @@
+{
+  "table": "transfers",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "transfer_id", "type": "long" },
+    { "name": "eventtype", "type": "string" },
+    { "name": "careunit", "type": "string" },
+    { "name": "intime", "type": "timestamp" },
+    { "name": "outtime", "type": "timestamp" }
+  ],
+  "partitions": ["eventtype"]
+}

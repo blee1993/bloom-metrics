@@ -1,0 +1,18 @@
+{
+  "tableName": "emar",
+  "columns": [
+    {"name": "subject_id", "type": "bigint"},
+    {"name": "hadm_id", "type": "bigint"},
+    {"name": "emar_id", "type": "string"},
+    {"name": "emar_seq", "type": "int"},
+    {"name": "poe_id", "type": "string"},
+    {"name": "pharmacy_id", "type": "bigint"},
+    {"name": "enter_provider_id", "type": "string"},
+    {"name": "charttime", "type": "timestamp"},
+    {"name": "medication", "type": "string"},
+    {"name": "event_txt", "type": "string"},
+    {"name": "scheduletime", "type": "timestamp"},
+    {"name": "storetime", "type": "timestamp"}
+  ],
+  "partitions": ["event_txt"]
+}

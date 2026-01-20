@@ -1,0 +1,29 @@
+# Makefile
+
+# parameters
+SCHEMAS_BASE_PATH ?= s3://project-buckt/schemas/
+GLUE_BASE_PATH    ?= s3://project-bucket/glue/
+GLUE_JOB_NAME := create-parquet-file
+GLUE_ROLE ?= AWSGlueServiceRole-MIMIC
+GLUE_VERSION := 4.0
+WORKER_TYPE := G.2X
+NUM_WORKERS := 5
+GLUE_SCRIPT_PATH := $(GLUE_BASE_PATH)raw_to_staged.py
+
+.PHONY: copy
+
+copy:
+	@echo "Copying schemas to $(SCHEMAS_BASE_PATH) and Glue job to $(GLUE_BASE_PATH)..."
+	aws s3 sync schemas/ $(SCHEMAS_BASE_PATH)
+	aws s3 cp scripts/aws_glue/raw_to_staged.py $(GLUE_BASE_PATH)
+	@echo "Copy complete!"
+
+create-glue-job:
+	aws glue create-job \
+		--name $(GLUE_JOB_NAME) \
+		--role $(GLUE_ROLE) \
+		--command '{"Name":"glueetl","ScriptLocation":"$(GLUE_SCRIPT_PATH)","PythonVersion":"3"}' \
+		--glue-version "$(GLUE_VERSION)" \
+		--worker-type $(WORKER_TYPE) \
+		--number-of-workers $(NUM_WORKERS) \
+		--default-arguments '{"--job-language":"python","--enable-continuous-cloudwatch-log":"true","--enable-metrics":"true"}'

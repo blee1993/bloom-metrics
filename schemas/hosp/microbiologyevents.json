@@ -1,0 +1,31 @@
+{
+  "table": "microbiologyevents",
+  "columns": [
+    { "name": "microevent_id", "type": "long" },
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "micro_specimen_id", "type": "long" },
+    { "name": "order_provider_id", "type": "string" },
+    { "name": "chartdate", "type": "timestamp" },
+    { "name": "charttime", "type": "timestamp" },
+    { "name": "spec_itemid", "type": "long" },
+    { "name": "spec_type_desc", "type": "string" },
+    { "name": "test_seq", "type": "int" },
+    { "name": "storedate", "type": "timestamp" },
+    { "name": "storetime", "type": "timestamp" },
+    { "name": "test_itemid", "type": "long" },
+    { "name": "test_name", "type": "string" },
+    { "name": "org_itemid", "type": "long" },
+    { "name": "org_name", "type": "string" },
+    { "name": "isolate_num", "type": "int" },
+    { "name": "quantity", "type": "string" },
+    { "name": "ab_itemid", "type": "long" },
+    { "name": "ab_name", "type": "string" },
+    { "name": "dilution_text", "type": "string" },
+    { "name": "dilution_comparison", "type": "string" },
+    { "name": "dilution_value", "type": "double" },
+    { "name": "interpretation", "type": "string" },
+    { "name": "comments", "type": "string" }
+  ],
+  "partitions": ["test_name"]
+}

@@ -1,0 +1,7 @@
+{
+  "table": "caregiver",
+  "columns": [
+    { "name": "caregiver_id", "type": "long" }
+  ],
+  "partitions": []
+}

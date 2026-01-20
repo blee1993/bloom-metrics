@@ -1,0 +1,17 @@
+{
+  "table": "chartevents",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "stay_id", "type": "long" },
+    { "name": "caregiver_id", "type": "long" },
+    { "name": "charttime", "type": "timestamp" },
+    { "name": "storetime", "type": "timestamp" },
+    { "name": "itemid", "type": "long" },
+    { "name": "value", "type": "string" },
+    { "name": "valuenum", "type": "double" },
+    { "name": "valueuom", "type": "string" },
+    { "name": "warning", "type": "int" }
+  ],
+  "partitions": ["stay_id"]
+}

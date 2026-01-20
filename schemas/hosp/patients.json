@@ -1,0 +1,12 @@
+{
+  "table": "patients",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "gender", "type": "string" },
+    { "name": "anchor_age", "type": "int" },
+    { "name": "anchor_year", "type": "int" },
+    { "name": "anchor_year_group", "type": "string" },
+    { "name": "dod", "type": "timestamp" }
+  ],
+  "partitions": ["anchor_year_group"]
+}

@@ -1,0 +1,27 @@
+{
+  "table": "prescriptions",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "pharmacy_id", "type": "long" },
+    { "name": "poe_id", "type": "string" },
+    { "name": "poe_seq", "type": "int" },
+    { "name": "order_provider_id", "type": "string" },
+    { "name": "starttime", "type": "timestamp" },
+    { "name": "stoptime", "type": "timestamp" },
+    { "name": "drug_type", "type": "string" },
+    { "name": "drug", "type": "string" },
+    { "name": "formulary_drug_cd", "type": "string" },
+    { "name": "gsn", "type": "string" },
+    { "name": "ndc", "type": "string" },
+    { "name": "prod_strength", "type": "string" },
+    { "name": "form_rx", "type": "string" },
+    { "name": "dose_val_rx", "type": "double" },
+    { "name": "dose_unit_rx", "type": "string" },
+    { "name": "form_val_disp", "type": "double" },
+    { "name": "form_unit_disp", "type": "string" },
+    { "name": "doses_per_24_hrs", "type": "double" },
+    { "name": "route", "type": "string" }
+  ],
+  "partitions": ["drug"]
+}

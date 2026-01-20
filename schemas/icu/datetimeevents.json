@@ -1,0 +1,16 @@
+{
+  "table": "datetimeevents",
+  "columns": [
+    { "name": "subject_id", "type": "long" },
+    { "name": "hadm_id", "type": "long" },
+    { "name": "stay_id", "type": "long" },
+    { "name": "caregiver_id", "type": "long" },
+    { "name": "charttime", "type": "timestamp" },
+    { "name": "storetime", "type": "timestamp" },
+    { "name": "itemid", "type": "long" },
+    { "name": "value", "type": "timestamp" },
+    { "name": "valueuom", "type": "string" },
+    { "name": "warning", "type": "int" }
+  ],
+  "partitions": ["subject_id"]
+}
