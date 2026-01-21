@@ -13,5 +13,5 @@
     { "name": "valueuom", "type": "string" },
     { "name": "warning", "type": "int" }
   ],
-  "partitions": ["stay_id"]
+  "partitions": ["caregiver_id"]
 }

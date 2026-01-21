@@ -29,5 +29,5 @@
     { "name": "dispensation", "type": "string" },
     { "name": "fill_quantity", "type": "double" }
   ],
-  "partitions": ["medication"]
+  "partitions": ["frequency"]
 }

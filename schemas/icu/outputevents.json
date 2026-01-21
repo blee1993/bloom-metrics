@@ -11,5 +11,5 @@
     { "name": "value", "type": "double" },
     { "name": "valueuom", "type": "string" }
   ],
-  "partitions": ["subject_id"]
+  "partitions": ["value"]
 }

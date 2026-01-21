@@ -23,5 +23,5 @@
     { "name": "doses_per_24_hrs", "type": "double" },
     { "name": "route", "type": "string" }
   ],
-  "partitions": ["drug"]
+  "partitions": ["route"]
 }

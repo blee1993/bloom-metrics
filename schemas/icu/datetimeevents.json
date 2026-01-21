@@ -12,5 +12,5 @@
     { "name": "valueuom", "type": "string" },
     { "name": "warning", "type": "int" }
   ],
-  "partitions": ["subject_id"]
+  "partitions": ["valueuom"]
 }

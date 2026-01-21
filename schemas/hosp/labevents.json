@@ -18,5 +18,5 @@
     {"name": "priority", "type": "string"},
     {"name": "comments", "type": "string"}
   ],
-  "partitions": ["order_provider_id"]
+  "partitions": ["priority"]
 }
